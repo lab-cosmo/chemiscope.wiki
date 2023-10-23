@@ -1,1 +1,1 @@
-Welcome to the chemiscope wiki!
+This wiki only contains the [release process](https://github.com/lab-cosmo/chemiscope/wiki/Release-process) for chemiscope
