@@ -6,19 +6,13 @@
 
 # Putting the release on PyPI
 
-1. Clean all temporary artifacts `./utils/clean-python.sh`
-2. Build the Python sdist and wheel
-
-```bash
-pip install build
-python -m build . --outdir dist/python/
-```
-
+1. Wait for Github CI to build the wheels & sdist
+2. Download the wheel & sdist from the action artifacts
 3. Upload sdist and wheel to pypi
 
 ```bash
 pip install twine
-twine upload dist/python/chemiscope*
+twine upload <path/to/downloaded/files>/chemiscope*
 ```
 
 # Putting the release on npm
