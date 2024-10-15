@@ -7,7 +7,7 @@
 # Putting the release on PyPI
 
 1. Wait for Github CI to build the wheels & sdist
-2. Download the wheel & sdist from the action artifacts
+2. Download the wheel & sdist from the automatically created release
 3. Upload sdist and wheel to pypi
 
 ```bash
